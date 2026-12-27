@@ -39,3 +39,5 @@ cd backend && pip install pytest httpx && pytest -q
 | `SMTP_*` | Optional. Without `SMTP_HOST`, alert emails are only logged in the DB (`sent_notifications`). |
 
 See `HANDOFF_FOR_GEMINI.md` for architecture, API, what was fixed and the backlog.
+
+..
